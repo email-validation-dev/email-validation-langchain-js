@@ -1,0 +1,51 @@
+{
+  "name": "@email-validation/langchain",
+  "version": "1.1.5",
+  "description": "A LangChain.js tool that checks whether an email address can receive mail, with the email-validation.org API.",
+  "keywords": [
+    "langchain",
+    "langchain-tool",
+    "ai-agent",
+    "email",
+    "email-validation",
+    "email-verification"
+  ],
+  "homepage": "https://email-validation.org/",
+  "author": "Email Validation LLC <support@email-validation.org>",
+  "license": "MIT",
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "default": "./dist/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=24"
+  },
+  "peerDependencies": {
+    "@langchain/core": ">=1.1.8 <2.0.0"
+  },
+  "dependencies": {
+    "@email-validation/sdk": "^1.1.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/email-validation-dev/email-validation-langchain-js.git"
+  },
+  "bugs": {
+    "email": "support@email-validation.org"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
